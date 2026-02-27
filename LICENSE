@@ -1,6 +1,12 @@
+# MIT License / رخصة MIT
+
+---
+
+## English Version
+
 MIT License
 
-Copyright (c) 2026 S6kh7
+Copyright (c) 2026 7ee Store / Salemdev
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +25,26 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Arabic Version / النسخة العربية
+
+رخصة MIT
+
+حقوق النشر (c) 2026 7ee Store / Salemdev
+
+يُمنح بموجب هذه الرخصة، مجانًا، لأي شخص يحصل على نسخة
+من هذا البرنامج وملفات التوثيق المرفقة (المشار إليها فيما يلي بـ "البرنامج")،
+الحق في التعامل مع البرنامج بدون أي قيود، بما في ذلك على سبيل المثال لا الحصر
+حق استخدامه ونسخه وتعديله ودمجه ونشره وتوزيعه ومنحه كترخيص فرعي و/أو بيعه،
+وكذلك السماح للأشخاص الذين يُزودون بالبرنامج بالقيام بذلك، شريطة الالتزام بالشروط التالية:
+
+يجب تضمين إشعار حقوق النشر أعلاه وهذا الإشعار في جميع
+النسخ أو الأجزاء الجوهرية من البرنامج.
+
+يتم توفير البرنامج "كما هو"، بدون أي ضمان من أي نوع، سواء صريح أو ضمني،
+بما في ذلك، على سبيل المثال لا الحصر، ضمانات القابلية للتسويق،
+الملاءمة لغرض معين وعدم الانتهاك. 
+لا يتحمل المؤلفون أو أصحاب حقوق النشر أي مسؤولية عن أي مطالبة، أضرار أو التزامات أخرى،
+سواء في إطار عقد، ضرر مدني أو غير ذلك، تنشأ عن البرنامج أو نتيجة لاستخدامه أو التعامل معه.
